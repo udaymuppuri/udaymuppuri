@@ -86,6 +86,8 @@ A full-stack online food ordering platform that allows users to explore restaura
 - Database integration for restaurant and menu management
 
 **Tech:** Java • Java Servlets • JSP • JDBC • MySQL • HTML • CSS • JavaScript
+
+
 ---
 
 ## 💼 Internship Experience
